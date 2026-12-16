@@ -7,3 +7,8 @@ dist/
 tmp/
 apps/site/dist/
 apps/site/assets-src/
+
+.task/
+.evidence/
+.review/
+.env
